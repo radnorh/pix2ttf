@@ -1,0 +1,27 @@
+{
+	"name": {
+		"family": "PixelFont",
+		"style": "Regular"
+	},
+
+	"tile": { "w": 5, "h": 9 },
+	"border": { "w": 1, "h": 1 },
+	"offset": { "x": 1, "y": 1 },
+
+	"color": "#000000",
+	"pixel_size": 128,
+	"baseline": 1,
+	"monospace": false,
+	"spacing": 1,
+
+	"glyphs": [
+		" !\"#$%&'()*+,-./",
+		"0123456789:;<=>?",
+		"@ABCDEFGHIJKLMNO",
+		"PQRSTUVWXYZ[\\]^_",
+		"`abcdefghijklmno",
+		"pqrstuvwxyz{|}~∎"
+	],
+
+	"hide": " "
+}
